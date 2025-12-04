@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Shopping Tab Extension",
+  "version": "1.0",
+  "description": "Adds a Shopping tab to Google search results that redirects to a specific URL with the search query.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["*://www.google.com/search*"],
+      "js": ["content.js"]
+    }
+  ]
+}
